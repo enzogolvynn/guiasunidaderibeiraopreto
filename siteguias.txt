@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Tutoriais Afya</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      border-bottom: 2px solid #E31C79;
+    }
+    header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+    header h1 {
+      color: #E31C79;
+      font-size: 1.8em;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+    nav button {
+      background-color: #E31C79;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    nav button:hover {
+      background-color: #b21761;
+    }
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+    .video-container {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      aspect-ratio: 16/9;
+    }
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .descricao {
+      margin-top: 15px;
+      font-size: 1em;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="imagens/logo-afya.png" alt="Logo Afya">
+  <h1>Guia de Tutoriais</h1>
+</header>
+
+<nav>
+  <button onclick="document.getElementById('player').src='https://www.youtube.com/embed/ao-coNbn1jI?rel=0&autoplay=1'; document.getElementById('descricao').textContent='Verificar atualizações para melhorar o desempenho do notebook.';">1 - Desempenho Notebook</button>
+  <button onclick="document.getElementById('player').src='https://www.youtube.com/embed/5Bojv3t5spA?rel=0&autoplay=1'; document.getElementById('descricao').textContent='Limpar cache do sistema e navegador para evitar lentidão.';">2 - Limpar Cache</button>
+  <button onclick="document.getElementById('player').src='https://www.youtube.com/embed/25jO5V7iiro?rel=0&autoplay=1'; document.getElementById('descricao').textContent='Configurar a impressora da recepção passo a passo.';">3 - Impressora Recepção</button>
+  <button onclick="document.getElementById('player').src='https://www.youtube.com/embed/XzbGgWX6yQo?rel=0&autoplay=1'; document.getElementById('descricao').textContent='Solucionar problemas de áudio no notebook.';">4 - Áudio</button>
+  <button onclick="document.getElementById('player').src='https://www.youtube.com/embed/LI-5Nh-h7JQ?rel=0&autoplay=1'; document.getElementById('descricao').textContent='Preserve pelo seu notebook — orientações gerais.';">5 - Preserve Notebook</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Internet da unidade: AFYA-CORP, AFYA-ALUNOS, AFYA-VISITANTES';">6 - Internet Unidade</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Trocar senha de rede.';">7 - Trocar senha de rede</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Configurar e-mail corporativo no Outlook.';">8 - Configurar e-mail Outlook</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Liberar espaço no HD/SSD.';">9 - Liberar espaço HD</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Atualizar Windows e programas padrão.';">10 - Atualizar Windows</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Corrigir erro de login em sistemas internos.';">11 - Corrigir login sistema</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Ajustar resolução ou segunda tela.';">12 - Ajustar resolução/monitor</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Instalar impressora local via USB.';">13 - Instalar impressora USB</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Recuperar documento não salvo no Word/Excel.';">14 - Recuperar documento</button>
+  <button onclick="document.getElementById('player').src=''; document.getElementById('descricao').textContent='Limpeza física básica do notebook.';">15 - Limpeza física notebook</button>
+</nav>
+
+<main>
+  <div class="video-container">
+    <iframe id="player" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+  <div class="descricao" id="descricao">
+    Clique em um botão acima para ver o tutorial.
+  </div>
+</main>
+
+</body>
+</html>
